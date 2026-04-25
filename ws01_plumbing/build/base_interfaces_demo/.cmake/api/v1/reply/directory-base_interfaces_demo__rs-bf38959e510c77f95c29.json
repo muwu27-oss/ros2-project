@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "base_interfaces_demo__rs",
+		"source" : "/home/muwu27/ros2_tutorial/ws01_plumbing/build/base_interfaces_demo/base_interfaces_demo__rs"
+	}
+}

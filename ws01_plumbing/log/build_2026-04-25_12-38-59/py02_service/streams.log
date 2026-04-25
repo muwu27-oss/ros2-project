@@ -1,0 +1,41 @@
+[0.559s] Invoking command in '/home/muwu27/ros2_tutorial/ws01_plumbing/src/py02_service': PYTHONPATH=/home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py02_service build --build-base /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build install --record /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/install.log --single-version-externally-managed install_data
+[0.724s] running egg_info
+[0.724s] creating ../../build/py02_service/py02_service.egg-info
+[0.725s] writing ../../build/py02_service/py02_service.egg-info/PKG-INFO
+[0.725s] writing dependency_links to ../../build/py02_service/py02_service.egg-info/dependency_links.txt
+[0.725s] writing entry points to ../../build/py02_service/py02_service.egg-info/entry_points.txt
+[0.725s] writing requirements to ../../build/py02_service/py02_service.egg-info/requires.txt
+[0.725s] writing top-level names to ../../build/py02_service/py02_service.egg-info/top_level.txt
+[0.725s] writing manifest file '../../build/py02_service/py02_service.egg-info/SOURCES.txt'
+[0.727s] reading manifest file '../../build/py02_service/py02_service.egg-info/SOURCES.txt'
+[0.728s] writing manifest file '../../build/py02_service/py02_service.egg-info/SOURCES.txt'
+[0.728s] running build
+[0.728s] running build_py
+[0.729s] creating /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build
+[0.729s] creating /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build/lib
+[0.729s] creating /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build/lib/py02_service
+[0.729s] copying py02_service/demo01_server_py.py -> /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build/lib/py02_service
+[0.729s] copying py02_service/demo02_client_py.py -> /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build/lib/py02_service
+[0.729s] copying py02_service/__init__.py -> /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build/lib/py02_service
+[0.729s] running install
+[0.729s] running install_lib
+[0.729s] creating /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/python3.10/site-packages/py02_service
+[0.729s] copying /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build/lib/py02_service/demo01_server_py.py -> /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/python3.10/site-packages/py02_service
+[0.729s] copying /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build/lib/py02_service/demo02_client_py.py -> /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/python3.10/site-packages/py02_service
+[0.729s] copying /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build/lib/py02_service/__init__.py -> /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/python3.10/site-packages/py02_service
+[0.729s] byte-compiling /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/python3.10/site-packages/py02_service/demo01_server_py.py to demo01_server_py.cpython-310.pyc
+[0.730s] byte-compiling /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/python3.10/site-packages/py02_service/demo02_client_py.py to demo02_client_py.cpython-310.pyc
+[0.730s] byte-compiling /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/python3.10/site-packages/py02_service/__init__.py to __init__.cpython-310.pyc
+[0.730s] running install_data
+[0.730s] creating /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/share/ament_index
+[0.730s] creating /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/share/ament_index/resource_index
+[0.730s] creating /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/share/ament_index/resource_index/packages
+[0.730s] copying resource/py02_service -> /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/share/ament_index/resource_index/packages
+[0.730s] copying package.xml -> /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/share/py02_service
+[0.730s] running install_egg_info
+[0.732s] Copying ../../build/py02_service/py02_service.egg-info to /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/python3.10/site-packages/py02_service-0.0.0-py3.10.egg-info
+[0.732s] running install_scripts
+[0.745s] Installing demo01_server_py script to /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/py02_service
+[0.745s] Installing demo02_client_py script to /home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/py02_service
+[0.745s] writing list of installed files to '/home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/install.log'
+[0.762s] Invoked command in '/home/muwu27/ros2_tutorial/ws01_plumbing/src/py02_service' returned '0': PYTHONPATH=/home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/muwu27/ros2_tutorial/ws01_plumbing/install/py02_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py02_service build --build-base /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/build install --record /home/muwu27/ros2_tutorial/ws01_plumbing/build/py02_service/install.log --single-version-externally-managed install_data

@@ -1,0 +1,3 @@
+[console_scripts]
+demo01_param_server_py = py04_param.demo01_param_server_py:main
+

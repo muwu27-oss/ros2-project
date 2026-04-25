@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating pkg02_helloworld_py.egg-info
+writing pkg02_helloworld_py.egg-info/PKG-INFO
+writing dependency_links to pkg02_helloworld_py.egg-info/dependency_links.txt
+writing entry points to pkg02_helloworld_py.egg-info/entry_points.txt
+writing requirements to pkg02_helloworld_py.egg-info/requires.txt
+writing top-level names to pkg02_helloworld_py.egg-info/top_level.txt
+writing manifest file 'pkg02_helloworld_py.egg-info/SOURCES.txt'
+reading manifest file 'pkg02_helloworld_py.egg-info/SOURCES.txt'
+writing manifest file 'pkg02_helloworld_py.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/lib/python3.10/site-packages/pkg02-helloworld-py.egg-link (link to .)
+Installing helloworld script to /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/lib/pkg02_helloworld_py
+
+Installed /home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py
+running symlink_data
+creating /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/share/ament_index
+creating /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/share/ament_index/resource_index
+creating /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/share/ament_index/resource_index/packages
+symbolically linking /home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py/resource/pkg02_helloworld_py -> /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/share/ament_index/resource_index/packages
+symbolically linking /home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py/package.xml -> /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/share/pkg02_helloworld_py

@@ -1,0 +1,24 @@
+[0.284s] Invoking command in '/home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py/build --no-deps symlink_data
+[0.427s] running develop
+[0.501s] running egg_info
+[0.501s] creating pkg02_helloworld_py.egg-info
+[0.501s] writing pkg02_helloworld_py.egg-info/PKG-INFO
+[0.501s] writing dependency_links to pkg02_helloworld_py.egg-info/dependency_links.txt
+[0.501s] writing entry points to pkg02_helloworld_py.egg-info/entry_points.txt
+[0.501s] writing requirements to pkg02_helloworld_py.egg-info/requires.txt
+[0.501s] writing top-level names to pkg02_helloworld_py.egg-info/top_level.txt
+[0.501s] writing manifest file 'pkg02_helloworld_py.egg-info/SOURCES.txt'
+[0.502s] reading manifest file 'pkg02_helloworld_py.egg-info/SOURCES.txt'
+[0.502s] writing manifest file 'pkg02_helloworld_py.egg-info/SOURCES.txt'
+[0.503s] running build_ext
+[0.503s] Creating /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/lib/python3.10/site-packages/pkg02-helloworld-py.egg-link (link to .)
+[0.504s] Installing helloworld script to /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/lib/pkg02_helloworld_py
+[0.504s] 
+[0.504s] Installed /home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py
+[0.504s] running symlink_data
+[0.504s] creating /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/share/ament_index
+[0.504s] creating /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/share/ament_index/resource_index
+[0.504s] creating /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/share/ament_index/resource_index/packages
+[0.504s] symbolically linking /home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py/resource/pkg02_helloworld_py -> /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/share/ament_index/resource_index/packages
+[0.504s] symbolically linking /home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py/package.xml -> /home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/share/pkg02_helloworld_py
+[0.522s] Invoked command in '/home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/muwu27/ros2_tutorial/ws00_helloworld_py/install/pkg02_helloworld_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/muwu27/ros2_tutorial/ws00_helloworld_py/build/pkg02_helloworld_py/build --no-deps symlink_data
